@@ -1,0 +1,2 @@
+# v0.6.10 — Turn timer and End My Turn
+Restores original v0.5.28 five-minute synchronized timer, GM pause/resume/reset, automatic turn advancement and player-only End My Turn. Active side ownership checked by GM; one eligible owner can end that side, as in v0.2.7. Last turn stops at Round Complete; GM advances round. Persisted deadline survives refresh, and turn transitions wait for combat/Rally. Requires active GM viewing battle scene. Foundry module socket identity is not independently authenticated. No changes to combat formulas. Live testing required.
