@@ -1,0 +1,6 @@
+# v0.6.6 — Battle Actions / ability selection
+- Consolidates Charge, Volley, Form Up, Move! Move! Move! and Reform the Line under Use Selected Ability. Charge/Volley use the existing combat options and resolver; Brace remains a reactive combat option. Rally remains the existing failed-morale prompt, not a selectable general ability.
+- Two-column GM panel follows the original screenshot. Existing native functions are reused. Legacy actions absent from the archive delegate to exact-name world macros where present; missing macros are dimmed and report their absence. No missing macro implementation is fabricated. Create Commander, Draw Tactical, Turn Tracker, Set Drawing Visibility, Deploy Units, Undo Last Combat, Edit / Route Units, Set Start Positions, Reset Positions, Reset Battle need matching macros. Manage Commanders and Battle Strength have limited native fallback dialogs. Reset Selected Turn uses its matching macro or is labeled Reset Selected Move.
+- Movement pause toggles the existing movement watcher; resuming restores the existing setting-driven restrictions.
+- Original Crown importer, damage, wound sync, registry and combat mechanics unchanged.
+- Live Foundry and world macro integration require testing.
